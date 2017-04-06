@@ -2,6 +2,8 @@
 1. Ubuntu install 
  - apt-get purge wolfram-engine
  - extend swap 100M -> 1000M
+ - wget https://bootstrap.pypa.io/get-pip.py
+ - python get-pip.py
 2. [ROS install](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
 3. [miniconda](https://conda.io/miniconda.html): python 2.7 32bit
  - <del> wget http://repo.continuum.io/miniconda/Miniconda2-latest-Linux-armv7l.sh </del>
