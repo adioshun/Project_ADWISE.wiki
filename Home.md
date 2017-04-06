@@ -17,4 +17,4 @@
  - sudo pip install mock
 6. IDE
  - sudo pip install jupyter [Link](http://mmays.hatenablog.com/entry/2016/09/25/165644)
- - jupyter notebook
+ - jupyter notebook --allow-root
