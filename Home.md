@@ -2,3 +2,13 @@
 1. Ubuntu install 
 2. [ROS install](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
 3. [miniconda](https://conda.io/miniconda.html): python 2.7 32bit
+ - <del> wget http://repo.continuum.io/miniconda/Miniconda2-latest-Linux-armv7l.sh </del>
+ - apt-get purge wolfram-engine
+4. OpenCv
+ - sudo apt-get install python-opencv
+ - sudo pip install imutils
+5. Tensorflow For Python 2.7 [Link](https://github.com/samjabrahams/tensorflow-on-raspberry-pi#installing-from-pip) 
+ - wget https://github.com/samjabrahams/tensorflow-on-raspberry-pi/releases/download/v1.0.0/tensorflow-1.0.0-cp27-none-linux_armv7l.whl
+ - sudo pip install tensorflow-1.0.0-cp27-none-linux_armv7l.whl
+ - sudo pip uninstall mock 
+ - sudo pip install mock
