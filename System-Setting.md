@@ -20,4 +20,15 @@
  - sudo pip install jupyter [Link](http://mmays.hatenablog.com/entry/2016/09/25/165644)
  - jupyter notebook --allow-root
 7. AP Mode 
- - USING YOUR NEW RASPBERRY PI 3 AS A WIFI ACCESS POINT WITH HOSTAPD : [Eng](https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/), [Kor](http://blog.naver.com/plaonn9/220894020586), [Script](https://gist.github.com/Lewiscowles1986/fecd4de0b45b2029c390)
+```bash
+apt-get install dnsmasq hostapd
+vi /etc/dhcpcd.conf 
+vi /etc/network/interfaces
+service dhcpd restart
+service dhcpcd restart
+ifdown wlan0
+ifup wlan0
+vi /etc/hostapd/hostapd.conf 
+/usr/sbin/hostapd /etc/hostapd/hostapd.conf 
+```
+ - ref : [Eng](https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/), [Kor](http://blog.naver.com/plaonn9/220894020586), [Script](https://gist.github.com/Lewiscowles1986/fecd4de0b45b2029c390)
