@@ -19,3 +19,5 @@
 6. IDE
  - sudo pip install jupyter [Link](http://mmays.hatenablog.com/entry/2016/09/25/165644)
  - jupyter notebook --allow-root
+7. AP Mode 
+ - USING YOUR NEW RASPBERRY PI 3 AS A WIFI ACCESS POINT WITH HOSTAPD : [Eng](https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/), [Kor](http://blog.naver.com/plaonn9/220894020586), [Script](https://gist.github.com/Lewiscowles1986/fecd4de0b45b2029c390)
