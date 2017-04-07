@@ -2,6 +2,7 @@
 
 1. Ubuntu install 
  - apt-get purge wolfram-engine
+ - sudo apt-get install xrdp
  - extend swap 100M -> 1000M
  - wget https://bootstrap.pypa.io/get-pip.py
  - python get-pip.py
