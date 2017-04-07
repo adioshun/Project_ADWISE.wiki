@@ -1,3 +1,5 @@
+![}(http://i.imgur.com/DxKYyIp.png)
+
 1. Ubuntu install 
  - apt-get purge wolfram-engine
  - extend swap 100M -> 1000M
