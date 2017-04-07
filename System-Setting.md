@@ -1,4 +1,4 @@
-![}(http://i.imgur.com/DxKYyIp.png)
+![](http://i.imgur.com/DxKYyIp.png)
 
 1. Ubuntu install 
  - apt-get purge wolfram-engine
