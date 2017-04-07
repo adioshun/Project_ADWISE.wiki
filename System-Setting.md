@@ -20,6 +20,9 @@
  - sudo pip install jupyter [Link](http://mmays.hatenablog.com/entry/2016/09/25/165644)
  - jupyter notebook --allow-root
 7. AP Mode 
+- [GUI Config](http://askubuntu.com/questions/180733/how-to-setup-an-access-point-mode-wi-fi-hotspot)
+
+- CUI Config
 ```bash
 apt-get install dnsmasq hostapd
 vi /etc/dhcpcd.conf 
