@@ -40,5 +40,5 @@ service dhcpcd restart
 ifdown wlan0
 ifup wlan0
 vi /etc/hostapd/hostapd.conf 
-/usr/sbin/hostapd /etc/hostapd/hostapd.conf 
+/usr/sbin/hostapd /etc/hostapd/hostapd.conf # add to `/etc/rc.local` for start-up service
 ```
