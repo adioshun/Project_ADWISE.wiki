@@ -43,6 +43,6 @@ vi /etc/hostapd/hostapd.conf
 /usr/sbin/hostapd /etc/hostapd/hostapd.conf # add to `/etc/rc.local` for start-up service
 ```
 # 8. OBD2 Connection
-http://www.patrickmin.com/linux/tip.php?name=obd2
-http://python-obd.readthedocs.io/en/latest/#installation
-https://ubuntuforums.org/showthread.php?t=901550&page=5
+- http://www.patrickmin.com/linux/tip.php?name=obd2
+- http://python-obd.readthedocs.io/en/latest/#installation
+- https://ubuntuforums.org/showthread.php?t=901550&page=5
