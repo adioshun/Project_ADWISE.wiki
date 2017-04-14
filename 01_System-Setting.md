@@ -43,6 +43,42 @@ vi /etc/hostapd/hostapd.conf
 /usr/sbin/hostapd /etc/hostapd/hostapd.conf # add to `/etc/rc.local` for start-up service
 ```
 # 8. OBD2 Connection
+## INSTALL THE SUPPORTING BLUETOOTH SOFTWARE:
+```
+sudo apt-get install bluetooth bluez-utils blueman
+pip install obd
+```
+
+## DETECT THE DEVICE - BLUETOOTH
+```
+lsusb #find OBD Address eg. 0a5c:2101 
+lsusb -v -d 0a5c:2101 # show detailed infor.
+dmesg | tail # check kernel msg eg. `Bluetooth: RFCOMM TTY layer initialized`
+```
+
+## LINKING the COMM PORT: SYMBOLIC vs HARD
+```
+ls -l /dev/ttyS*
+ls -l /dev/rf*
+sudo chmod 766 /dev/rfcomm0
+sudo rm /dev/ttyS3
+sudo ln /dev/rfcomm0 /dev/ttyS3
+sudo chmod 766 /dev/ttyS3
+```
+> [ref](https://ubuntuforums.org/showthread.php?t=901550&page=5)
+
+## 8.2 Data gathering Test
+```
+import obd
+connection = obd.OBD() # auto-connects to USB or RF port
+cmd = obd.commands.SPEED # select an OBD command (sensor)
+response = connection.query(cmd) # send the command, and parse the response
+print(response.value) # returns unit-bearing values thanks to Pint
+print(response.value.to("mph")) # user-friendly unit conversions
+```
+
+
+> [ref](http://python-obd.readthedocs.io/en/latest/#installation)
+
+
 - http://www.patrickmin.com/linux/tip.php?name=obd2
-- http://python-obd.readthedocs.io/en/latest/#installation
-- https://ubuntuforums.org/showthread.php?t=901550&page=5
