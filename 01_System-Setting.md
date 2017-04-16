@@ -45,10 +45,23 @@ vi /etc/hostapd/hostapd.conf
 # 8. OBD2 Connection
 ## INSTALL THE SUPPORTING BLUETOOTH SOFTWARE:
 ```
-sudo apt-get install bluetooth bluez-utils blueman
+apt-get install libusb-dev libdbus-1-dev libglib2.0-dev libudev-dev libical-dev libreadline-dev
+# OR apt-get install glib2.0 libdbus-1-dev  libudev-dev
+
+# sudo apt-get install bluetooth bluez-utils blueman # source install
 pip install obd
 ```
 
+## bluez installation
+```
+cd ~
+wget http://www.kernel.org/pub/linux/bluetooth/bluez-5.37.tar.xz
+tar xvf bluez-5.37.tar.xz
+./bluez-5.37/configure
+make
+make install
+```
+https://learn.adafruit.com/install-bluez-on-the-raspberry-pi/installation
 ## DETECT THE DEVICE - BLUETOOTH
 ```
 lsusb #find OBD Address eg. 0a5c:2101 
