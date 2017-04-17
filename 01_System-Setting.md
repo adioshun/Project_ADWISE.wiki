@@ -77,8 +77,10 @@ sudo rm /dev/ttyS3
 sudo ln /dev/rfcomm0 /dev/ttyS3
 sudo chmod 766 /dev/ttyS3
 ```
-> [ref](https://ubuntuforums.org/showthread.php?t=901550&page=5)
-> Ref : [Bluetooth in RFCOMM mode (as a serial port)](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=78838)
+> - [ref](https://ubuntuforums.org/showthread.php?t=901550&page=5)
+> - Ref : [Bluetooth in RFCOMM mode (as a serial port)](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=78838)
+
+# OBD Programming (/w Python)
 ```
 import obd #pip install obd
 connection = obd.OBD() # auto-connects to USB or RF port
