@@ -47,9 +47,8 @@ vi /etc/hostapd/hostapd.conf
 ```
 apt-get install libusb-dev libdbus-1-dev libglib2.0-dev libudev-dev libical-dev libreadline-dev
 # OR apt-get install glib2.0 libdbus-1-dev  libudev-dev
+sudo apt-get install bluetooth blueman 
 
-# sudo apt-get install bluetooth bluez-utils blueman # source install
-pip install obd
 ```
 
 ## bluez installation
@@ -81,7 +80,7 @@ sudo chmod 766 /dev/ttyS3
 > [ref](https://ubuntuforums.org/showthread.php?t=901550&page=5)
 > Ref : [Bluetooth in RFCOMM mode (as a serial port)](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=78838)
 ```
-import obd
+import obd #pip install obd
 connection = obd.OBD() # auto-connects to USB or RF port
 cmd = obd.commands.SPEED # select an OBD command (sensor)
 response = connection.query(cmd) # send the command, and parse the response
