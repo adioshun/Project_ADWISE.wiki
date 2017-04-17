@@ -77,8 +77,12 @@ sudo rm /dev/ttyS3
 sudo ln /dev/rfcomm0 /dev/ttyS3
 sudo chmod 766 /dev/ttyS3
 ```
-> - [ref](https://ubuntuforums.org/showthread.php?t=901550&page=5)
-> - Ref : [Bluetooth in RFCOMM mode (as a serial port)](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=78838)
+- [How to enable BLUETOOTH in Ubuntu 10.04 for a BLUETOOTH ODBII Code Reader.](https://ubuntuforums.org/showthread.php?t=901550&page=5)
+- [Bluetooth in RFCOMM mode (as a serial port)](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=78838)
+
+- [BLUETOOTH COMMUNICATION BETWEEN RASPBERRY PI AND ARDUINO](http://www.uugear.com/portfolio/bluetooth-communication-between-raspberry-pi-and-arduino/)
+
+- [Serial over Bluetooth](http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/bluetooth/serial-over-bluetooth)
 
 # 9. OBD Programming (/w Python)
 ```
@@ -90,6 +94,9 @@ print(response.value) # returns unit-bearing values thanks to Pint
 print(response.value.to("mph")) # user-friendly unit conversions
 ```
 
+
+
+- 
 
 > [ref](http://python-obd.readthedocs.io/en/latest/#installation)
 
