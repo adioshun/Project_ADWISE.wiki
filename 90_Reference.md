@@ -86,3 +86,24 @@ CAN-Bus Board for Raspberry Pi  (Instead of OBD2 Connector)
 # ADAS
 
   - [우분투에서 openCV 카메라 영상받기 예제](http://minimonk.net/3238)
+
+### Rasperry Pi
+  ![](https://cdn-images-1.medium.com/max/800/1*kZAy4r4H-RBtczsv8o1kfA.png)
+  - [TensorFlow Image Recognition on a Raspberry Pi](https://blog.insightdatascience.com/tensorflow-image-recognition-on-a-raspberry-pi-3645a1634c66#.d2avqp25i)
+
+# Realtime 
+- YOLO Detector Trained using Udacity SDC dataset, it runs at 15 hz with a GTX 1070﻿
+- https://www.youtube.com/watch?v=qrL7ko_ARb0
+
+- [Streaming Video Analysis in Python](https://opendatascience.com/blog/streaming-video-analysis-python/), [원문](https://svds.com/streaming-video-analysis-python/?utm_campaign=ODSC%20blog&utm_source=ODSC)
+
+- [Real-time facial landmark detection with OpenCV, Python, and dlib](http://www.pyimagesearch.com/2017/04/17/real-time-facial-landmark-detection-opencv-python-dlib/): 실시간 비디오 입력 받기
+
+# Tools 
+
+- [OBD Auto Doctor](https://www.obdautodoctor.com/tour): PC, MAC
+
+- [OBD-2 Diagnostics](http://www.fordscorpio.co.uk/obd2info.htm)
+
+# GUI 만들기
+- [Creating Kivy apps](https://kivy.org/docs/gettingstarted/intro.html)
