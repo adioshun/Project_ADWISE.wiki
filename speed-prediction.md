@@ -1,0 +1,1 @@
+[This is a proposal to solve the speed prediction challenge posted by https://comma.ai/](https://github.com/experiencor/speed-prediction)
